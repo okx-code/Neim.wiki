@@ -5,8 +5,8 @@ The general rule for the character chosen for a function:
 - Monad taking `int`; uppercase bold
 - Monad taking `list`; lowercase bold
 - Dyads; double struck
-- Loops, conditionals etc; 
-- Variables, greek character.
+- Loops, conditionals etc; uppercase greek
+- Variables; lowercase greek.
 
 You can find Nilads on the Variables page.
 
