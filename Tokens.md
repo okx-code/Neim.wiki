@@ -8,6 +8,8 @@ The general rule for the character chosen for a function:
 - Loops, conditionals etc; uppercase greek
 - Variables; lowercase greek.
 
+Notes: For `Λ` and `Σ`, the `)` character is not required at the end if the end is the end of the file.
+
 | Token | Input | Function |
 |-------|-------|----------------------|
 | `Λ .. )` | list | Keep those in the list where `<elem> ..` is equal to `1`
