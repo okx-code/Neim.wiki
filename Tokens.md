@@ -10,16 +10,19 @@ The general rule for the character chosen for a function:
 
 | Token | Input | Function |
 |-------|-------|----------------------|
+| `Λ .. )` | list | Keep those in the list where `<elem> ..` is equal to `1`
+| `Σ .. )` | list | Keep those in the list where `<elem> ..` is equal to `0`
+| `)` | n/a | Close loop/conditional etc.
 | `I` | | Take one line of input
 | `R` | | Randomly choose 1 or 0
 | `𝐈` | int | (0 .. n]
-| `𝐍` | int | Multiply by -1 |
-| `𝐏` | int | Prime factors |
+| `𝐍` | int | Multiply by -1 
+| `𝐏` | int | Prime factors 
 | `𝐑` | int | [0 .. n)
-| `𝐔` | int | Unique prime factors |
-| `𝐩` | list | Product |
-| `𝐬` | list | Sum |
-| `𝐮` | list | Uniquify |
+| `𝐔` | int | Unique prime factors 
+| `𝐩` | list | Product 
+| `𝐬` | list | Sum 
+| `𝐮` | list | Uniquify 
 | `ℂ` | int, int | Check for coprimality
 | `𝔼` | int, int | Check for equality
 | `𝕄` | int, int | Modulo
