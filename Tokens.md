@@ -22,9 +22,11 @@ Special Cases:
 | `R` | | Randomly choose 1 or 0
 | `𝐈` | int | (0 .. n]
 | `𝐍` | int | Multiply by -1 
-| `𝐏` | int | Prime factors 
+| `𝐏` | int | Prime factors
 | `𝐑` | int | [0 .. n)
-| `𝐔` | int | Unique prime factors 
+| `𝐔` | int | Unique prime factors
+| `𝐥` | list | Get largest element
+| `𝐬` | list | Get smallest element
 | `𝐩` | list | Product 
 | `𝐬` | list | Sum 
 | `𝐮` | list | Uniquify 
@@ -32,4 +34,5 @@ Special Cases:
 | `𝔼` | int, int | Check for equality
 | `𝕄` | int, int | Modulo
 | `𝕆` | int int | Logical OR
+| `𝕔` | list, int | Get closest value to `int` in `list`
 | `𝕞` | int, int | Check that `a` is a multiple of `b`
