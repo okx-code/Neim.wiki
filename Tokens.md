@@ -38,6 +38,6 @@ Special Cases:
 | `𝔼` | int, int | Check for equality
 | `𝕄` | int, int | Modulo
 | `𝕆` | int, int | Logical OR
+| `𝕏` | int, int | [first .. second)
 | `𝕔` | list, int | Get closest value to `int` in `list`
 | `𝕞` | int, int | Check that `a` is a multiple of `b`
-| `𝕏` | int, int | [first .. second)
