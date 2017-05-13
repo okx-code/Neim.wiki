@@ -40,3 +40,4 @@ Special Cases:
 | `𝕆` | int, int | Logical OR
 | `𝕔` | list, int | Get closest value to `int` in `list`
 | `𝕞` | int, int | Check that `a` is a multiple of `b`
+| `𝕏` | int, int | [first .. second)
