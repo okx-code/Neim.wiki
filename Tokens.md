@@ -8,8 +8,6 @@ The general rule for the character chosen for a function:
 - Loops, conditionals etc; uppercase greek
 - Variables; lowercase greek.
 
-You can find Nilads on the Variables page.
-
 | Token | Input | Function |
 |-------|-------|----------------------|
 | `𝐍` | int | Multiply by -1 |
