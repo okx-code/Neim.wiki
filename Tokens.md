@@ -21,12 +21,14 @@ Special Cases:
 | `I` | | Take one line of input
 | `R` | | Randomly choose 1 or 0
 | `𝐈` | int | (0 .. n]
+| `𝐌` | int | Check for primality
 | `𝐍` | int | Multiply by -1 
 | `𝐏` | int | Prime factors
 | `𝐑` | int | [0 .. n)
 | `𝐔` | int | Unique prime factors
-| `𝐥` | list | Get largest element
-| `𝐬` | list | Get smallest element
+| `𝐠` | list | Get greatest element
+| `𝐥` | list | Length
+| `𝐦` | list | Get smallest element
 | `𝐩` | list | Product 
 | `𝐬` | list | Sum 
 | `𝐮` | list | Uniquify 
