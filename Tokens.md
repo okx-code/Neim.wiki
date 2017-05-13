@@ -14,7 +14,7 @@ Special Cases:
 
 | Token | Input | Function |
 |-------|-------|----------------------|
-| `Θ` | | Push currently looped value |
+| `Θ` | | Push currently looped value or `100` if not in loop
 | `Λ .. )` | list | Keep those in the list where `<elem> ..` is equal to `1`
 | `Σ .. )` | list | Keep those in the list where `<elem> ..` is equal to `0`
 | `)` | n/a | Close loop/conditional etc.
