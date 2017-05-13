@@ -21,6 +21,7 @@ Special Cases:
 | `)` | | Close loop/conditional etc.
 | `I` | | Take one line of input
 | `R` | | Randomly choose 1 or 0
+| `𝐄` | int | Check for palindromity
 | `𝐈` | int | (0 .. n]
 | `𝐌` | int | Check for primality
 | `𝐍` | int | Multiply by -1 
