@@ -17,7 +17,7 @@ Special Cases:
 | `Θ` | | Push currently looped value or `100` if not in loop
 | `Λ .. )` | list | Keep those in the list where `<elem> ..` is equal to `1`
 | `Σ .. )` | list | Keep those in the list where `<elem> ..` is equal to `0`
-| `)` | n/a | Close loop/conditional etc.
+| `)` | | Close loop/conditional etc.
 | `I` | | Take one line of input
 | `R` | | Randomly choose 1 or 0
 | `𝐈` | int | (0 .. n]
