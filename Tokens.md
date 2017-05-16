@@ -21,12 +21,18 @@ Special Cases:
 | `)` | | Close loop/conditional etc.
 | `I` | | Take one line of input
 | `R` | | Randomly choose 1 or 0
+| `𝐀` | int, int | Logical AND
+| `𝐁` | int | Calculate all possible substrings
 | `𝐄` | int | Check for palindromity
+| `𝐅` | int | Get all factors
 | `𝐈` | int | (0 .. n]
+| `𝐋` | int | Get the first `n` primes
 | `𝐌` | int | Check for primality
 | `𝐍` | int | Multiply by -1 
+| `𝐎` | int | Logical NOT (in Neim, only 1 is truthy)
 | `𝐏` | int | Prime factors
 | `𝐑` | int | [0 .. n)
+| `𝐒` | int | Create a singleton list out of this
 | `𝐔` | int | Unique prime factors
 | `𝐠` | list | Get greatest element
 | `𝐥` | list | Length
