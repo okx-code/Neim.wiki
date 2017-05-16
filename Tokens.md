@@ -14,6 +14,9 @@ Special Cases:
 
 | Token | Input | Function |
 |-------|-------|----------------------|
+| `₁` | | Get first input line
+| `₂` | | Get second input line
+| `₃` | | Get third input line
 | `Γ .. )` | list | Perform the operation(s) `..` on each element in the list
 | `Θ` | | Push currently looped value or `100` if not in loop
 | `Λ .. )` | list | Keep those in the list where `<elem> ..` is equal to `1`
