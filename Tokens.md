@@ -22,31 +22,37 @@ Special Cases:
 | `Λ .. )` | list | Keep those in the list where `<elem> ..` is equal to `1`
 | `Σ .. )` | list | Keep those in the list where `<elem> ..` is equal to `0`
 | `)` | | Close loop/conditional etc.
+| `D` | any | Duplicate
 | `I` | | Take one line of input
 | `R` | | Randomly choose 1 or 0
 | `𝐀` | int, int | Logical AND
 | `𝐁` | int | Calculate all possible substrings
 | `𝐄` | int | Check for palindromity
 | `𝐅` | int | Get all factors
-| `𝐈` | int | (0 .. n]
+| `𝐈` | int | Inclusive range: (0 .. n]
 | `𝐋` | int | Get the first `n` primes
 | `𝐌` | int | Check for primality
 | `𝐍` | int | Multiply by -1 
 | `𝐎` | int | Logical NOT (in Neim, only 1 is truthy)
 | `𝐏` | int | Prime factors
-| `𝐑` | int | [0 .. n)
+| `𝐑` | int | Exclusive range: [0 .. n)
 | `𝐒` | int | Create a singleton list out of this
 | `𝐔` | int | Unique prime factors
+| `𝐝` | list | Get deltas (differences) between elements
 | `𝐠` | list | Get greatest element
+| `𝐣` | list | Join elements into an `int`
 | `𝐥` | list | Length
 | `𝐦` | list | Get smallest element
 | `𝐩` | list | Product 
 | `𝐬` | list | Sum 
-| `𝐮` | list | Uniquify 
+| `𝐮` | list | Uniquify
+| `𝔸` | list, int | Append `int` to the end of `list`
 | `ℂ` | int, int | Check for coprimality
 | `𝔼` | int, int | Check for equality
 | `𝕄` | int, int | Modulo
 | `𝕆` | int, int | Logical OR
+| `𝕊` | int, int | Subtract
 | `𝕏` | int, int | [first .. second)
 | `𝕔` | list, int | Get closest value to `int` in `list`
+| `𝕚` | int, list | Check that the `int` is in the `list`
 | `𝕞` | int, int | Check that `a` is a multiple of `b`
