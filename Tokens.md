@@ -22,10 +22,11 @@ Special Cases:
 | `Λ .. )` | list | Keep those in the list where `<elem> ..` is equal to `1`
 | `Σ .. )` | list | Keep those in the list where `<elem> ..` is equal to `0`
 | `)` | | Close loop/conditional etc.
+| `>` | int | Increment
+| `<` | int | Decrement
 | `D` | any | Duplicate
 | `I` | | Take one line of input
 | `R` | | Randomly choose 1 or 0
-| `𝐀` | int, int | Logical AND
 | `𝐁` | int | Calculate all possible substrings
 | `𝐄` | int | Check for palindromity
 | `𝐅` | int | Get all factors
@@ -37,6 +38,7 @@ Special Cases:
 | `𝐏` | int | Prime factors
 | `𝐑` | int | Exclusive range: [0 .. n)
 | `𝐒` | int | Create a singleton list out of this
+| `𝐓` | int | Factorial
 | `𝐔` | int | Unique prime factors
 | `𝐝` | list | Get deltas (differences) between elements
 | `𝐠` | list | Get greatest element
@@ -47,12 +49,16 @@ Special Cases:
 | `𝐬` | list | Sum 
 | `𝐮` | list | Uniquify
 | `𝔸` | list, int | Append `int` to the end of `list`
+| `𝔻` | int, int | Add
 | `ℂ` | int, int | Check for coprimality
 | `𝔼` | int, int | Check for equality
 | `𝕄` | int, int | Modulo
 | `𝕆` | int, int | Logical OR
 | `𝕊` | int, int | Subtract
+| `𝕍` | int, int | Integer division
+| `𝕎` | int, int | Power
 | `𝕏` | int, int | [first .. second)
+| `𝕒` | int, int | Logical AND
 | `𝕔` | list, int | Get closest value to `int` in `list`
 | `𝕚` | int, list | Check that the `int` is in the `list`
 | `𝕞` | int, int | Check that `a` is a multiple of `b`
