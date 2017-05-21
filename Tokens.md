@@ -54,6 +54,7 @@ Special Cases:
 | `𝔼` | int, int | Check for equality
 | `𝕄` | int, int | Modulo
 | `𝕆` | int, int | Logical OR
+| `ℝ` | int, int | Repeat `a`, `b` times
 | `𝕊` | int, int | Subtract
 | `𝕍` | int, int | Integer division
 | `𝕎` | int, int | Power
@@ -62,3 +63,4 @@ Special Cases:
 | `𝕔` | list, int | Get closest value to `int` in `list`
 | `𝕚` | int, list | Check that the `int` is in the `list`
 | `𝕞` | int, int | Check that `a` is a multiple of `b`
+| `𝕣` | int, int | Repeat `b`, `a` times
