@@ -56,6 +56,7 @@ Special Cases:
 | `𝕆` | int, int | Logical OR
 | `ℝ` | int, int | Repeat `a`, `b` times
 | `𝕊` | int, int | Subtract
+| `𝕋` | int, int | Multiply
 | `𝕍` | int, int | Integer division
 | `𝕎` | int, int | Power
 | `𝕏` | int, int | [first .. second)
