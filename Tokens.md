@@ -17,8 +17,8 @@ Special Cases:
 | `₁` | | Get first input line
 | `₂` | | Get second input line
 | `₃` | | Get third input line
-| `Γ .. )` | any | Perform the operation(s) `..` on each element in the list. Implicit exclusive range if integer.
-| `Δ .. )` | any | If integer, create inclusive range or if list, add one to each value, then perform the operation(s) `..` on each element.
+| `Γ .. )` | any | Perform the operation(s) `..` on each element in the list.<br/>Implicit exclusive range if integer.
+| `Δ .. )` | any | If integer, create inclusive range or if list, add one to each value,<br/>then perform the operation(s) `..` on each element.
 | `Θ` | | Push currently looped value or `100` if not in loop
 | `Λ .. )` | list | Keep those in the list where `<elem> ..` is equal to `1`
 | `Σ .. )` | list | Keep those in the list where `<elem> ..` is equal to `0`
