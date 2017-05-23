@@ -51,7 +51,7 @@ Special Cases:
 | `𝐩` | list | Product 
 | `𝐬` | list | Sum 
 | `𝐮` | list | Uniquify
-| `𝔸` | list, int | Append `int` to the end of `list`
+| `𝔸` | any, any | Append `b` to the end of `a`
 | `𝔻` | int, int | Add
 | `ℂ` | int, int | Check for coprimality
 | `𝔼` | int, int | Check for equality
