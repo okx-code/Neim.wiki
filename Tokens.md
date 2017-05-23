@@ -9,7 +9,7 @@ The general rule for the character chosen for a function:
 - Variables; lowercase greek.
 
 Special Cases:
-- For `Λ` and `Σ`, the `)` character is not required at the end if the end is the end of the file.
+- For certain characters, the `)` character is not required at the end if the end is the end of the file.
 
 
 | Token | Input | Function |
@@ -17,7 +17,8 @@ Special Cases:
 | `₁` | | Get first input line
 | `₂` | | Get second input line
 | `₃` | | Get third input line
-| `Γ .. )` | list | Perform the operation(s) `..` on each element in the list
+| `Γ .. )` | any | Perform the operation(s) `..` on each element in the list. Implicit exclusive range if integer.
+| `Δ .. )` | any | If integer, create inclusive range or if list, add one to each value, then perform the operation(s) `..` on each element.
 | `Θ` | | Push currently looped value or `100` if not in loop
 | `Λ .. )` | list | Keep those in the list where `<elem> ..` is equal to `1`
 | `Σ .. )` | list | Keep those in the list where `<elem> ..` is equal to `0`
@@ -27,6 +28,7 @@ Special Cases:
 | `D` | any | Duplicate
 | `I` | | Take one line of input
 | `R` | | Randomly choose 1 or 0
+| `U` | any | Duplicate from underneath: `a, b -> a, b, a`
 | `𝐁` | int | Calculate all possible substrings
 | `𝐄` | int | Check for palindromity
 | `𝐅` | int | Get all factors
@@ -62,6 +64,8 @@ Special Cases:
 | `𝕏` | int, int | [first .. second)
 | `𝕒` | int, int | Logical AND
 | `𝕔` | list, int | Get closest value to `int` in `list`
+| `𝕖` | list, int | Get first `b` elements of `a`
+| `𝕗` | list, int | Get last `b` elements of `a`
 | `𝕚` | int, list | Check that the `int` is in the `list`
 | `𝕞` | int, int | Check that `a` is a multiple of `b`
 | `𝕣` | int, int | Repeat `b`, `a` times
