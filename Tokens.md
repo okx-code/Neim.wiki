@@ -29,7 +29,8 @@ Special Cases:
 | `I` | | Take one line of input
 | `R` | | Randomly choose 1 or 0
 | `U` | any | Duplicate from underneath: `a, b -> a, b, a`
-| `f` | | Push an infinite list of fibonacci numbers (well, up until `2^63-1`)
+| `f` | | Infinite list of fibonacci numbers (well, up until `2^63-1`)
+| `p` | int | Infinite list of polygonal numbers with side length `a`.
 | `𝐁` | int | Calculate all possible substrings
 | `𝐄` | int | Check for palindromity
 | `𝐅` | int | Get all factors
