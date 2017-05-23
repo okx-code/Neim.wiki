@@ -18,7 +18,7 @@ Special Cases:
 | `₂` | | Get second input line
 | `₃` | | Get third input line
 | `Γ .. )` | any | Perform the operation(s) `..` on each element in the list.<br/>Implicit exclusive range if integer.
-| `Δ .. )` | any | If integer, create inclusive range or if list, add one to each value,<br/>then perform the operation(s) `..` on each element.
+| `Δ .. )` | any | If integer, create inclusive range or if list, add one to each value.<br/>Then perform the operation(s) `..` on each element.
 | `Θ` | | Push currently looped value or `100` if not in loop
 | `Λ .. )` | list | Keep those in the list where `<elem> ..` is equal to `1`
 | `Σ .. )` | list | Keep those in the list where `<elem> ..` is equal to `0`
@@ -57,6 +57,7 @@ Special Cases:
 | `𝔼` | int, int | Check for equality
 | `𝕄` | int, int | Modulo
 | `𝕆` | int, int | Logical OR
+| `ℙ` | int, int | Get the `a`th polygonal number for a polygon with `b` sides.
 | `ℝ` | int, int | Repeat `a`, `b` times
 | `𝕊` | int, int | Subtract
 | `𝕋` | int, int | Multiply
