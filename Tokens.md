@@ -29,6 +29,7 @@ Special Cases:
 | `I` | | Take one line of input
 | `R` | | Randomly choose 1 or 0
 | `U` | any | Duplicate from underneath: `a, b -> a, b, a`
+| `f` | | Push an infinite list of fibonacci numbers (well, up until `2^63-1`)
 | `𝐁` | int | Calculate all possible substrings
 | `𝐄` | int | Check for palindromity
 | `𝐅` | int | Get all factors
@@ -64,6 +65,7 @@ Special Cases:
 | `𝕏` | int, int | [first .. second)
 | `𝕒` | int, int | Logical AND
 | `𝕔` | list, int | Get closest value to `int` in `list`
+| `𝕕` | int, list | Get the `a`th element of `b`.
 | `𝕖` | list, int | Get first `b` elements of `a`
 | `𝕗` | list, int | Get last `b` elements of `a`
 | `𝕚` | int, list | Check that the `int` is in the `list`
