@@ -52,7 +52,8 @@ Special Cases:
 | `𝐣` | list | Join elements into an `int`
 | `𝐥` | list | Length
 | `𝐦` | list | Get smallest element
-| `𝐩` | list | Product 
+| `𝐨` | list | Sort
+| `𝐩` | list | Product
 | `𝐬` | list | Sum 
 | `𝐮` | list | Uniquify
 | `𝔸` | any, any | Append `b` to the end of `a`
