@@ -21,6 +21,7 @@ Special Cases:
 | `Δ .. )` | any | If integer, create inclusive range or if list, add one to each value.<br/>Then perform the operation(s) `..` on each element.
 | `Θ` | | Push currently looped value or `100` if not in loop
 | `Λ .. )` | list | Keep those in the list where `<elem> ..` is equal to `1`
+| `Ξ .. )` | any | If int and equal to `1`, or if list and contains `1`, do `..`
 | `Σ .. )` | list | Keep those in the list where `<elem> ..` is equal to `0`
 | `)` | | Close loop/conditional etc.
 | `>` | int | Increment
@@ -31,6 +32,8 @@ Special Cases:
 | `U` | any | Duplicate from underneath: `a, b -> a, b, a`
 | `f` | | Infinite list of fibonacci numbers (well, up until `2^63-1`)
 | `p` | int | Infinite list of polygonal numbers with side length `a`.
+| `t` | | Shortcut for `3p`
+| `q` | | Shortcut for `4p`
 | `𝐁` | int | Calculate all possible substrings
 | `𝐄` | int | Check for palindromity
 | `𝐅` | int | Get all factors
