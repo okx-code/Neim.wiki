@@ -34,6 +34,7 @@ Special Cases:
 | `p` | int | Infinite list of polygonal numbers with side length `a`.
 | `t` | | Shortcut for `3p`
 | `q` | | Shortcut for `4p`
+| `𝐀` | int | Absolute
 | `𝐁` | int | Calculate all possible substrings
 | `𝐄` | int | Check for palindromity
 | `𝐅` | int | Get all factors
@@ -43,6 +44,7 @@ Special Cases:
 | `𝐍` | int | Multiply by -1 
 | `𝐎` | int | Logical NOT (in Neim, only 1 is truthy)
 | `𝐏` | int | Prime factors
+| `𝐐` | any | Check that all elements are equal
 | `𝐑` | int | Exclusive range: [0 .. n)
 | `𝐒` | int | Create a singleton list out of this
 | `𝐓` | int | Factorial
