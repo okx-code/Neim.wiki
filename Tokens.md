@@ -42,7 +42,7 @@ Special Cases:
 | `𝐈` | int | Inclusive range: (0 .. n]
 | `𝐋` | int | Get the first `n` primes
 | `𝐌` | int | Check for primality
-| `𝐍` | int | Multiply by -1 
+| `𝐍` | int | Compute `-a`
 | `𝐎` | int | Logical NOT (in Neim, only 1 is truthy)
 | `𝐏` | int | Prime factors
 | `𝐐` | any | Check that all elements are equal
