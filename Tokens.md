@@ -23,6 +23,7 @@ Special Cases:
 | `Λ .. )` | list | Keep those in the list where `<elem> ..` is equal to `1`
 | `Ξ .. )` | any | If int and equal to `1`, or if list and contains `1`, do `..`
 | `Σ .. )` | list | Keep those in the list where `<elem> ..` is equal to `0`
+| `Ψ` | list | Apply the next token to each element in the list
 | `)` | | Close loop/conditional etc.
 | `>` | int | Increment
 | `<` | int | Decrement
