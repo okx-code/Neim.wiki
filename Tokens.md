@@ -24,6 +24,7 @@ Additionally, if a token takes a list but instead an int is popped, the int will
 | `Θ` | | Push currently looped value or `100` if not in loop
 | `Λ .. )` | list | Keep those in the list where `<elem> ..` is equal to `1`
 | `Ξ .. )` | any | If int and equal to `1`, or if list and contains `1`, do `..`
+| `Π` | any | Assign the next variable to the top value in the stack
 | `Σ .. )` | list | Keep those in the list where `<elem> ..` is equal to `0`
 | `Φ` | | Push index in loop or `256` if not in loop
 | `Ψ` | list | Apply the next token to each element in the list
