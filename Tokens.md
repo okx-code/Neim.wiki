@@ -11,6 +11,8 @@ The general rule for the character chosen for a function:
 Special Cases:
 - For certain characters, the `)` character is not required at the end if the end is the end of the file.
 
+Additionally, if a token takes a list but instead an int is popped, the int will be exploded into a list
+
 
 | Token | Input | Function |
 |-------|-------|----------------------|
@@ -37,6 +39,7 @@ Special Cases:
 | `q` | | Shortcut for `4p`
 | `𝐀` | int | Absolute
 | `𝐁` | int | Calculate all possible substrings
+| `𝐂` | int | Get the characters
 | `𝐄` | int | Check for palindromity
 | `𝐅` | int | Get all factors
 | `𝐈` | int | Inclusive range: (0 .. n]
