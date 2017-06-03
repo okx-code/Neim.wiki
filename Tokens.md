@@ -11,7 +11,7 @@ The general rule for the character chosen for a function:
 Special Cases:
 - For certain characters, the `)` character is not required at the end if the end is the end of the file.
 
-Additionally, if a token takes a list but instead an int is popped, the int will be exploded into a list
+Additionally, if a token takes a list but instead an int is popped, the int will be exploded into a list and vice versa.
 
 
 | Token | Input | Function |
