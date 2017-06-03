@@ -25,6 +25,7 @@ Additionally, if a token takes a list but instead an int is popped, the int will
 | `Λ .. )` | list | Keep those in the list where `<elem> ..` is equal to `1`
 | `Ξ .. )` | any | If int and equal to `1`, or if list and contains `1`, do `..`
 | `Σ .. )` | list | Keep those in the list where `<elem> ..` is equal to `0`
+| `Φ` | | Push index in loop or `256` if not in loop
 | `Ψ` | list | Apply the next token to each element in the list
 | `)` | | Close loop/conditional etc.
 | `>` | int | Increment
