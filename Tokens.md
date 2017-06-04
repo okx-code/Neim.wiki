@@ -85,6 +85,10 @@ Additionally, if a token takes a list but instead an int is popped, the int will
 | `𝕕` | int, list | Get the `a`th element of `b`.
 | `𝕖` | list, int | Get first `b` elements of `a`
 | `𝕗` | list, int | Get last `b` elements of `a`
+| `𝕘` | list, int | Remove the first `b` elements of `a`
+| `𝕘` | list | Remove the first element of `a`
+| `𝕙` | list, int | Remove the last `b` elements of `a`
+| `𝕙` | list | Remove the last element of `a`
 | `𝕚` | int, list | Check that the `int` is in the `list`
 | `𝕞` | int, int | Check that `a` is a multiple of `b`
 | `𝕣` | int, int | Repeat `b`, `a` times
