@@ -28,9 +28,11 @@ Additionally, if a token takes a list but instead an int is popped, the int will
 | `Σ .. )` | list | Keep those in the list where `<elem> ..` is equal to `0`
 | `Φ` | | Push index in loop or `256` if not in loop
 | `Ψ` | list | Apply the next token to each element in the list
+| `(` | | Decompress a base 255 string
 | `)` | | Close loop/conditional etc.
 | `>` | int | Increment
 | `<` | int | Decrement
+| `B` | int | Compress a number into base 255
 | `D` | any | Duplicate
 | `I` | | Take one line of input
 | `R` | | Randomly choose 1 or 0
