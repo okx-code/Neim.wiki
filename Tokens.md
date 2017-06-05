@@ -32,6 +32,7 @@ Additionally, if a token takes a list but instead an int is popped, the int will
 | `$` | | Wrap stack to array
 | `( .. )` | | Decompress a base 255 string
 | `)` | | Close loop/conditional etc.
+| `_` | list | Push each element to the stack
 | `>` | int | Increment
 | `<` | int | Decrement
 | `B` | int | Compress a number into base 255
