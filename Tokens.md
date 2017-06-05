@@ -38,6 +38,7 @@ Additionally, if a token takes a list but instead an int is popped, the int will
 | `B` | int | Compress a number into base 255
 | `D` | any | Duplicate
 | `I` | | Take one line of input
+| `Q` | | Terminate program
 | `R` | | Randomly choose 1 or 0
 | `U` | any | Duplicate from underneath: `a, b -> a, b, a`
 | `c` | | Infinite list of perfect numbers (0-indexed)
