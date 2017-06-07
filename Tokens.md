@@ -75,6 +75,8 @@ Additionally, if a token takes a list but instead an int is popped, the int will
 | `𝔻` | int, int | Add
 | `ℂ` | int, int | Check for coprimality
 | `𝔼` | int, int | Check for equality
+| `𝔾` | int, int | Is `a > b`?
+| `𝕃` | int, int | Is `a < b`?
 | `𝕄` | int, int | Modulo
 | `𝕆` | int, int | Logical OR
 | `ℙ` | int, int | Get the `a`th polygonal number for a polygon with `b` sides.
