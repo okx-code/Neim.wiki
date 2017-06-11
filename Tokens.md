@@ -77,6 +77,7 @@ Additionally, if a token takes a list but instead an int is popped, the int will
 | `ℂ` | int, int | Check for coprimality
 | `𝔼` | int, int | Check for equality
 | `𝔾` | int, int | Is `a > b`?
+| `𝕀` | int, list | Index of `a` in `b`
 | `𝕃` | int, int | Is `a < b`?
 | `𝕄` | int, int | Modulo
 | `𝕆` | int, int | Logical OR
