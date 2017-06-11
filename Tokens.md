@@ -41,6 +41,8 @@ Additionally, if a token takes a list but instead an int is popped, the int will
 | `Q` | | Terminate program
 | `R` | | Randomly choose 1 or 0
 | `U` | any | Duplicate from underneath: `a, b -> a, b, a`
+| `\` | any | Delete
+| `/` | any | Delete from underneath: `a, b -> `b`
 | `c` | | Infinite list of perfect numbers (0-indexed)
 | `f` | | Infinite list of fibonacci numbers (well, up until `2^63-1`)
 | `p` | int | Infinite list of polygonal numbers with side length `a`.
