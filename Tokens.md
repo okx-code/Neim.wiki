@@ -69,6 +69,7 @@ Additionally, if a token takes a list but instead an int is popped, the int will
 | `𝐦` | list | Get smallest element
 | `𝐨` | list | Sort
 | `𝐩` | list | Product
+| `𝐫` | any | Reverse
 | `𝐬` | list | Sum 
 | `𝐮` | list | Uniquify
 | `𝔸` | any, any | Append `b` to the end of `a`
