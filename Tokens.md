@@ -103,3 +103,9 @@ Additionally, if a token takes a list but instead an int is popped, the int will
 | `𝕚` | int, list | Check that the `int` is in the `list`
 | `𝕞` | int, int | Check that `a` is a multiple of `b`
 | `𝕣` | int, int | Repeat `b`, `a` times
+| `ᚫ` | int | Multiply by 2
+| `ᚺ` | int | Divide by 2
+| `ᛄ` | int | Modulo 2
+| `ᛖ` | int | Add 2
+| `ᚠ` | int | Subtract 2
+| `ᛟ` | int, list | End all current loops/conditionals etc, and run `𝕚`.
