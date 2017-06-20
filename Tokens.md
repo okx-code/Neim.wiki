@@ -39,6 +39,7 @@ Additionally, if a token takes a list but instead an int is popped, the int will
 | `B` | int | Compress a number into base 255
 | `D` | any | Duplicate
 | `I` | | Take one line of input
+| `N .. )` | int | N times do `..`
 | `Q` | | Terminate program
 | `R` | | Randomly choose 1 or 0
 | `U` | any | Duplicate from underneath: `a, b -> a, b, a`
@@ -93,6 +94,7 @@ Additionally, if a token takes a list but instead an int is popped, the int will
 | `𝕎` | int, int | Power
 | `𝕏` | int, int | [first .. second)
 | `𝕒` | int, int | Logical AND
+| `𝕓` | any | Bifurcate; duplicate and reverse
 | `𝕔` | list, int | Get closest value to `int` in `list`
 | `𝕕` | int, list | Get the `a`th element of `b`.
 | `𝕖` | list, int | Get first `b` elements of `a`
