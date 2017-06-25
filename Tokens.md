@@ -67,6 +67,7 @@ Additionally, if a token takes a list but instead an int is popped, the int will
 | `𝐒` | int | Create a singleton list out of this
 | `𝐓` | int | Factorial
 | `𝐔` | int | Unique prime factors
+| `𝐕` | int | Proper divisors.
 | `𝐝` | list | Get deltas (differences) between elements
 | `𝐠` | list | Get greatest element
 | `𝐣` | list | Join elements into an `int`
