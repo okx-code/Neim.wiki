@@ -53,6 +53,7 @@ Additionally, if a token takes a list but instead an int is popped, the int will
 | `𝐀` | int | Absolute
 | `𝐁` | int | Calculate all possible substrings
 | `𝐂` | int | Get the characters
+| `𝐃` | int | Get the largest divisor under `a`.
 | `𝐄` | int | Check for palindromity
 | `𝐅` | int | Get all factors
 | `𝐈` | int | Inclusive range: (0 .. n]
