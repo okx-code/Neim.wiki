@@ -69,6 +69,7 @@ Additionally, if a token takes a list but instead an int is popped, the int will
 | `𝐓` | int | Factorial
 | `𝐔` | int | Unique prime factors
 | `𝐕` | int | Proper divisors.
+| `𝐗` | int | Get all prefixes
 | `𝐜` | int | Divisor count.
 | `𝐝` | list | Get deltas (differences) between elements
 | `𝐠` | list | Get greatest element
@@ -82,6 +83,7 @@ Additionally, if a token takes a list but instead an int is popped, the int will
 | `𝐬` | list | Sum
 | `𝐭` | int | Check if composite
 | `𝐮` | list | Uniquify
+| `𝐱` | int | Get all suffixes
 | `𝔸` | any, any | Append `b` to the end of `a`
 | `𝔻` | int, int | Add
 | `ℂ` | int, int | Check for coprimality
