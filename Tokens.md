@@ -16,6 +16,7 @@ Additionally, if a token takes a list but instead an int is popped, the int will
 
 | Token | Input | Function |
 |-------|-------|----------------------|
+| `ͻ .. )` | | Infinite loop.
 | `₁` | | Get first input line
 | `₂` | | Get second input line
 | `₃` | | Get third input line
@@ -29,6 +30,7 @@ Additionally, if a token takes a list but instead an int is popped, the int will
 | `Φ` | | Push index in loop or `256` if not in loop
 | `Ψ` | list | Apply the next token to each element in the list
 | `& .. )` | | Create a list of the elements pushed in `..`
+| `÷` | | Terminate loop/conditional etc, if the top of the stack is truthy
 | `#` | | Else statement
 | `$` | | Wrap stack to array
 | `( .. )` | | Decompress a base 255 string
