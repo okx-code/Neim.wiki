@@ -115,6 +115,7 @@ Additionally, if a token takes a list but instead an int is popped, the int will
 | `𝕚` | int, list | Check that the `int` is in the `list`
 | `𝕞` | int, int | Check that `a` is a multiple of `b`
 | `𝕟` | int, int | Concatenate
+| `𝕠` | list, int | Count the amount of `b` in `a`.
 | `𝕣` | int, int | Repeat `b`, `a` times
 | `ᚫ` | int | Multiply by 2
 | `ᚺ` | int | Divide by 2
