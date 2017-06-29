@@ -99,6 +99,7 @@ Additionally, if a token takes a list but instead an int is popped, the int will
 | `ℝ` | int, int | Repeat `a`, `b` times
 | `𝕊` | int, int | Subtract
 | `𝕋` | int, int | Multiply
+| `𝕌` | list, list | Only keep mutual elements [that are in both lists]
 | `𝕍` | int, int | Integer division
 | `𝕎` | int, int | Power
 | `𝕏` | int, int | [first .. second)
