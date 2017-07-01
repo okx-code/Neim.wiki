@@ -78,7 +78,7 @@ Additionally, if a token takes a list but instead an int is popped, the int will
 | `𝐣` | list | Join elements into an `int`
 | `𝐥` | list | Length
 | `𝐦` | list | Get smallest element
-| `𝐧` | any | Get the length, then create an inclusive range.
+| `𝐧` | any | Get the length, then create an exclusive range.
 | `𝐨` | list | Sort
 | `𝐩` | list | Product
 | `𝐫` | any | Reverse
