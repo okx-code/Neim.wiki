@@ -96,6 +96,7 @@ Additionally, if a token takes a list but instead an int is popped, the int will
 | `𝕄` | int, int | Modulo
 | `𝕆` | int, int | Logical OR
 | `ℙ` | int, int | Get the `a`th polygonal number for a polygon with `b` sides.
+| `ℚ` | any, any | Check for equality, ignoring types
 | `ℝ` | int, int | Repeat `a`, `b` times
 | `𝕊` | int, int | Subtract
 | `𝕋` | int, int | Multiply
