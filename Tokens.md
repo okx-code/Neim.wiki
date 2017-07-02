@@ -35,6 +35,7 @@ Additionally, if a token takes a list but instead an int is popped, the int will
 | `$` | | Wrap stack to array
 | `( .. )` | | Decompress a base 255 string
 | `)` | | Close loop/conditional etc.
+| `.. - ..` | | Assert that both sides evaluate to a truthy value
 | `/` | any | Delete from underneath: `a, b -> b`
 | `_` | list | Push each element to the stack
 | `>` | int | Increment
