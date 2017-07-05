@@ -120,6 +120,7 @@ Additionally, if a token takes a list but instead an int is popped, the int will
 | `𝕟` | int, int | Concatenate
 | `𝕠` | list, int | Count the amount of `b` in `a`.
 | `𝕣` | int, int | Repeat `b`, `a` times
+| `𝕤` | int, int | Push `b` minus `a`.
 | `ᚫ` | int | Multiply by 2
 | `ᚺ` | int | Divide by 2
 | `ᛄ` | int | Modulo 2
