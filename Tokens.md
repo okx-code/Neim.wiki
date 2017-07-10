@@ -129,3 +129,5 @@ Additionally, if a token takes a list but instead an int is popped, the int will
 | `ᛖ` | int | Add 2
 | `ᚠ` | int | Subtract 2
 | `ᛟ` | int, list | End all current loops/conditionals etc, and run `𝕚`.
+| `ᛦ` | int | Square
+| `ᛃ` | int | Modulo 2, then perform logical NOT.
